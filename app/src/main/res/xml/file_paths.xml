@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path
+        name="logs"
+        path="logs/" />
+    <cache-path
+        name="rawbridge_tmp"
+        path="rawbridge_tmp/" />
+    <external-path
+        name="canon_r50_raw"
+        path="Pictures/CanonR50/RAW/" />
+</paths>
